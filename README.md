@@ -5,10 +5,7 @@ A full-stack, responsive, and visual URL Shortener web application built using *
 ---
 
 ## 🎥 Video Demonstration
-> [!IMPORTANT]
-> **A walkthrough video is mandatory for submission review.** Replace the placeholder link below with your recorded Loom or YouTube video showing: signup, alias creation, redirection, analytics dashboard, public stats, CSV import, and edit/delete actions.
-
-**Demo Link**: [Watch the Loom Video Walkthrough](https://www.loom.com/share/93bc20a0a2fd44e68ef9c13749d6cdf5)
+**Demo Link**:https://www.loom.com/share/93bc20a0a2fd44e68ef9c13749d6cdf5
 
 ---
 
